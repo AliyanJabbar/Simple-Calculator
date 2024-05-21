@@ -1,10 +1,10 @@
 {
-  "name": "aliyan322jk-simple-calculator",
+  "name": "code_with_aliyan_simple_calculator",
   "version": "1.0.0",
   "description": "A Simple Calculator using TypeScript.",
   "main": "index.js",
   "type": "module",
-  "bin": "index.js", 
+  "bin": "index.js",
   "publishConfig": {
     "access": "public"
   },
@@ -14,7 +14,8 @@
   "author": "Aliyan Jabbar",
   "license": "MIT",
   "dependencies": {
-    "inquirer": "^9.2.16"
+    "inquirer": "^9.2.16",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/inquirer": "^9.0.7"
